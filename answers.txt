@@ -1,0 +1,21 @@
+Task 1:
+google.com 142.250.9.139
+github.com 140.82.114.3
+wikipedia.org 208.80.154.224
+
+Task 2:
+Step 1, the name: I type wikipedia.org
+Step 2, the DNS lookup: the DNS looks up wikipedia.org and finds that 208.80.154.224 is the ip address associated with the name
+Step 3, the IP address: the IP address finds a machine
+Step 4, the port: since wikipedia uses https, port 443 is used
+Step 5, the program: port 443 finds a program (which is the wikipedia home page, in this case)
+
+Task 3:
+Address 1: http://localhost:8080/games/7
+    protocol: http
+    host: localhost
+    port: 8080
+    path: /games/7
+    query string: none
+
+Address 2: https://store.example.com/games
