@@ -6,9 +6,9 @@ wikipedia.org 208.80.154.224
 Task 2:
 Step 1, the name: I type wikipedia.org
 Step 2, the DNS lookup: the DNS looks up wikipedia.org and finds that 208.80.154.224 is the ip address associated with the name
-Step 3, the IP address: the IP address finds a machine
+Step 3, the IP address: the IP address finds the machine associated with that ip
 Step 4, the port: since wikipedia uses https, port 443 is used
-Step 5, the program: port 443 finds a program (which is the wikipedia home page, in this case)
+Step 5, the program: the web server listening on port 443 finds a program (which is the wikipedia home page, in this case) and answers request
 
 Task 3:
 Address 1: http://localhost:8080/games/7
@@ -19,3 +19,49 @@ Address 1: http://localhost:8080/games/7
     query string: none
 
 Address 2: https://store.example.com/games
+    protocol: https
+    host: store.example.com
+    port: 443
+    path: /games
+    query string: none
+
+Address 3: http://localhost:3000/games?genre=Action
+    protocol: http
+    host: localhost
+    port: 3000
+    path: /games
+    query string: genre=Action
+
+Address 4: https://api.example.com:8443/games?maxPrice=20&multiplayer=true
+    protocol: https
+    host: api.example.com
+    port: 8443
+    path: /games
+    query string: maxPrice=20&multiplayer=true
+
+Address 5: http://10.0.0.15:8080/studios/3/games
+    protocol: http
+    host: 10.0.0.15
+    port: 8080
+    path: /studios/3/games
+    query string: none
+
+Task 4:
+1. GET /books no body 200
+2. GET /books/5 no body 200
+3. POST /books body 201
+4. PUT /books/5 body 200
+5. DELETE /books/5 no body 204
+6. GET /books/bookname no body 404
+7. POST /books body 400
+8. PUT /books body 405
+
+Task 5:
+1. yes
+2. yes
+3. no; post requests are not idempotent
+4. yes
+5. yes
+6. yes
+7. no; post requests are not idempotent
+8. yes
